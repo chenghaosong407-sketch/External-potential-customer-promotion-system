@@ -1,0 +1,2 @@
+# External-potential-customer-promotion-system
+通过这个系统能够去生产一些做外挂和外部宣传推广的文案，并且有一定可能性，这个系统会自动的去在一些主流媒介上发一些推广来吸引一部分用户实现商业价值
